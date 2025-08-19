@@ -13,3 +13,4 @@ Built with WordPress coding standards, fully PHPCS/WPCS/VIPCS compliant.
 ## PHPCS / WPCS / VIPCS
 The code is written clean and passes PHPCS with WPCS + VIPCS rulesets.  
 This repo demonstrates my ability to write VIP-ready WordPress code.
+(The code is already clean)
